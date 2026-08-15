@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    </head>
+    
+    <body>
+        <div id="hero">
+            <h1>Generate a<br><a>random password</a></h1>
+            <p>Never use an insecure password again</p>
+            <div id="generate-and-modifiers">
+                <button id="generator-btn" onclick="generatePasswords()">Generate passwords</button>
+                <script src="index.js"></script>
+            </div>
+        </div>
+        <div id="bottom-section">
+            <p class="centered">Click the desired password to copy</p>
+            <div id="passwords-all">
+                <div class="password-container" id="password1"></div>
+                <div class="password-container" id="password2"></div>
+            </div>
+        </div>
+    </body>
+    
+</html>
